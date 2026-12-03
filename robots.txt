@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /legal/
+
+# Cambia la dirección por el dominio real de la web
+Sitemap: https://www.TU-DOMINIO.com/sitemap.xml
